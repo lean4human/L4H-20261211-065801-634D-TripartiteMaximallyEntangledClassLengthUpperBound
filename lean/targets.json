@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-065801-634D-TripartiteMaximallyEntangledClassLengthUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every triple of local dimensions at least three, does the maximally entangled class of Buniy, Feger and Kephart contain a tensor with at most the sum of the three dimensions minus two nonzero coordinates in a fixed product basis?\n\n$$\n\\forall (d_1,d_2,d_3)\\in\\mathbb N^3,\\quad\n\\min(d_1,d_2,d_3)\\ge 3\n\\ \\Longrightarrow\\\n\\exists v\\in C_D,\\quad L(v)\\le d_1+d_2+d_3-2.\n$$\n\nThis assertion is the existence direction of the shortest-length equality in the third clause of the authors’ conjecture.",
+          "title": "An upper bound on coordinate length in the tripartite maximally entangled class",
+          "value": "The bound asks how few product basis coefficients can suffice to attain the minima of all four algebraic entanglement invariants, uniformly across tripartite dimensions."
+        },
+        "zh": {
+          "statement": "对每组三个局部维数都至少为三的情形，Buniy、Feger 和 Kephart 定义的最大纠缠类中，是否存在一个张量，使它在固定乘积基下的非零坐标数不超过三个维数之和减二？\n\n$$\n\\forall (d_1,d_2,d_3)\\in\\mathbb N^3,\\quad\n\\min(d_1,d_2,d_3)\\ge 3\n\\ \\Longrightarrow\\\n\\exists v\\in C_D,\\quad L(v)\\le d_1+d_2+d_3-2.\n$$\n\n这是原作者猜想第三款所述最短长度等式的存在性方向。",
+          "title": "三部最大纠缠类的最短坐标长度上界",
+          "value": "这一上界追问在任意符合条件的三部维数下，能否用给定数量的乘积基非零坐标同时达到四个代数纠缠不变量的最小值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Roman V. Buniy",
+          "Robert P. Feger",
+          "Thomas W. Kephart"
+        ],
+        "locator": "Page eighteen, section three, subsection C, third clause of conjecture three point four, upper-bound implication. The definitions are in equation one, definition two point one, equation two and the paragraph defining the shortest length, and equations A one through A six with the following paragraph in appendix A.",
+        "path": "README.md",
+        "prior_credit": "Buniy, Feger and Kephart proposed the shortest-length equality in the third clause of their conjecture. This registration isolates its existence direction.",
+        "revision": "e2c4d77a94ced8af1b08cb0fbf591e02498595e7",
+        "sha256": "306106fd9ab25c4d2f73f9cdaee33bbb4cb31b9d386da230e40eef1552e059b6"
+      },
+      "state": "preparing",
+      "target_digest": "242380829c86670d18f07037852acaee646d300eef6655c9ded746a2bbffffaf"
+    }
+  }
 }
